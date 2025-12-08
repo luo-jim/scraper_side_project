@@ -44,8 +44,8 @@ class FacebookSettings:
         self.fb_pwd = fb_pwd
         self.driver_path = driver_path
         self._set_spider(
-            driver_path=driver_path, 
             open_browser=open_browser
+            ,driver_path=driver_path
         )
         self._set_container()
         self._set_stop_point()
@@ -211,7 +211,9 @@ class FacebookGraphqlScraper(FacebookSettings):
                     payload_variables = init_payload.get("variables")
                     user_id = str(payload_variables["id"])
                     doc_id = str(init_payload.get("doc_id"))
-                    print("Collect posts wihout loggin in.")
+                    print("doc_id :",doc_id)
+                    print("doc_id")
+                    print("Collect posts wihout loggin in.12121212")
                     break
                 except Exception as e:
                     print("Wait 1 second to load page")

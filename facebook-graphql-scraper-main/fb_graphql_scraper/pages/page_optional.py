@@ -116,7 +116,9 @@ class PageOptional(object):
         try:
             reject_login_button = WebDriverWait(self.driver, 10).until(
             EC.visibility_of_element_located((self.locator.CLOSELOGIN)))
+            print("找到x 按鈕了!!!")
             reject_login_button.click()
+            print("點擊x 按鈕了!!!")
         except Exception as e:
             print(f"Click reject button failed, message:{e}")
 
